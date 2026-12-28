@@ -1,13 +1,13 @@
 {% set name = "aioftp" %}
-{% set version = "0.28.0" %}
+{% set version = "0.29.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 311f66e9ff726055f73e74764fb62e097ab806da3177c13f1356c8e7eaf9a65d
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: fc75e819c18c074dbb7dba90b4c6e8e1eb9423caddac91fd39c1d31aa602f1b7
 
 build:
   number: 0
